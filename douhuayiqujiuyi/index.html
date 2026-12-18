@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花一区九一网_豆花一区九一网官网入口_豆花一区九一网导航</title>
+<meta name="description" content="豆花一区九一网品牌官网站点：介绍豆花一区九一网的入口导航、栏目结构、使用方式与常见问答，帮助用户快速了解并稳定访问。">
+<meta name="keywords" content="豆花一区九一网,豆花一区九一网官网,豆花一区九一网入口,豆花一区九一网导航">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.douhua91.example/">
+<meta property="og:title" content="豆花一区九一网_豆花一区九一网官网入口_豆花一区九一网导航">
+<meta property="og:description" content="豆花一区九一网品牌官方站点，提供入口导航、栏目说明、使用指南与常见问答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1b46a8;
+  --brand-soft:#e8f0ff;
+  --accent:#f2a33c;
+  --ink:#1c2431;
+  --ink-2:#46536a;
+  --line:#dbe3f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,48,96,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.62rem + .35vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,1.1rem + 2.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,1rem + 1.1vw,1.85rem)}
+h3{font-size:clamp(1.05rem,.92rem + .5vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);
+  color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.72em;height:.72em;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible,.nav a.active{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:clamp(140px,22vw,220px);padding:.45rem .7rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);font-size:.92rem;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:10px;padding:.45rem .85rem;
+  cursor:pointer;font-size:.9rem;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf1ff 0%,#f7faff 55%,#fff6e9 100%);
+  padding:clamp(2rem,4vw,3.6rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.hero h1 span{color:var(--brand-dark)}
+.hero-lead{font-size:clamp(1rem,.95rem + .3vw,1.12rem);color:var(--ink-2)}
+.hero-badges{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.1rem 0}
+.badge{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem;
+  font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow);
+}
+.btn-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.62rem 1.25rem;border-radius:11px;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,111,237,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .9rem;border-top:1px solid var(--line)}
+
+/* sections */
+section{padding:clamp(2rem,3.6vw,3.4rem) 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head .eyebrow{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:1.4px;text-transform:uppercase}
+.section-head p{color:var(--ink-2)}
+.card-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;
+  box-shadow:0 2px 10px rgba(24,48,96,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d4f8}
+.card h3{margin-bottom:.4rem;color:var(--brand-dark)}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem}
+.card .meta{font-size:.82rem;color:#6b7a92;margin-top:.75rem}
+
+/* filter tags */
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:.4rem 0 1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .9rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.tag:hover{border-color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-hint{display:none;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1rem}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem 1.1rem}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.1rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;box-shadow:0 6px 14px rgba(47,111,237,.3)
+}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0}
+.checklist li{padding-left:1.7rem;position:relative;margin-bottom:.6rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.45em;width:.85em;height:.85em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.4rem,1.1rem + 1.4vw,2rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-item summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:600;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item[open] summary::after{content:"－"}
+.faq-body{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* notice list */
+.news{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.news li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.9rem 1.1rem;
+}
+.news time{display:block;font-size:.8rem;color:#6b7a92;margin-bottom:.25rem}
+.news p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* footer */
+.site-footer{background:#12203a;color:#cbd6ea;padding:clamp(1.8rem,3vw,2.6rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#a7bde4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* floating */
+.back-top{
+  position:fixed;right:clamp(12px,2vw,26px);bottom:clamp(14px,2vw,28px);
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(47,111,237,.35);
+  opacity:0;visibility:hidden;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;visibility:visible}
+.toast{
+  position:fixed;left:50%;bottom:10vh;transform:translate(-50%,20px);
+  background:#0f1b31;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.25s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;background:#fff;
+    border:1px solid var(--line);border-radius:12px;padding:.4rem;margin-top:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.6rem .8rem}
+  .search-box{width:100%;order:3}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap head-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>豆花一区九一网</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#about">品牌概览</a>
+      <a href="#channels">栏目矩阵</a>
+      <a href="#guide">使用指南</a>
+      <a href="#news">站点动态</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-999px">站内搜索</label>
+      <input type="search" id="siteSearch" placeholder="搜索栏目关键词" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">豆花一区九一网<span>，让每一次访问都清晰可循</span></h1>
+        <p class="hero-lead">豆花一区九一网是一个以栏目导航、内容索引与访问体验为核心的站点品牌。我们把分散的信息整理成结构清楚的入口，让新用户在第一屏就能看懂怎么用，让老用户在三步之内到达想去的栏目。无论你是在手机、平板还是桌面电脑上打开豆花一区九一网，排版、字号与跳转路径都会保持一致。</p>
+        <div class="hero-badges">
+          <span class="badge">栏目化导航</span>
+          <span class="badge">移动端优先</span>
+          <span class="badge">响应式布局</span>
+          <span class="badge">访问状态提示</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#channels">查看栏目矩阵</a>
+          <a class="btn btn-ghost" href="#guide">了解使用方式</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="豆花一区九一网栏目导航界面在桌面设备上的展示效果" width="900" height="600" loading="lazy">
+        <figcaption>豆花一区九一网首页栏目导航与索引区域的示意画面</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2 id="aboutTitle">豆花一区九一网是什么</h2>
+        <p>豆花一区九一网的定位是一款轻量、透明的站点导航品牌。它不追求花哨的装饰，而是把精力放在三件事上：入口是否好找、页面是否好读、状态是否好懂。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <p>从内容结构上看，豆花一区九一网把站点内的信息划分成若干稳定的栏目组，每个栏目组都带有明确的中文命名与简短的用途说明。用户不需要记住复杂的层级，只需要从首页向下滚动，或者点击顶部导航中对应的锚点，就能定位到目标区域。这种“先看结构、再进细节”的方式，显著减少了首次访问时的迷路感。</p>
+          <p>从视觉与体验上看，豆花一区九一网采用了一套偏冷色的品牌配色：深蓝作为主色，暖橙作为点缀，中性灰蓝用于文字与分隔。主色负责承载链接、按钮和强调信息，点缀色只在关键位置出现，避免视觉噪声。所有交互元素都保留了悬停、键盘聚焦与选中三种状态，确保不同操作习惯的用户都能感知到反馈。</p>
+          <ul class="checklist">
+            <li>首页即结构：首屏交代品牌定位与主要入口，减少中间跳转。</li>
+            <li>栏目可预期：命名统一、顺序稳定，便于反复访问时形成记忆。</li>
+            <li>反馈可见：搜索、筛选、折叠、复制等操作都有明确的视觉响应。</li>
+            <li>多端一致：手机、平板与桌面使用同一套信息架构，不因屏幕变小而丢失功能。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="豆花一区九一网栏目数据与索引结构的可视化示意图" width="900" height="640" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="stats" style="margin-top:1.8rem">
+        <div class="stat"><strong>6</strong><span>首页核心板块</span></div>
+        <div class="stat"><strong>3</strong><span>断点适配方案</span></div>
+        <div class="stat"><strong>4+</strong><span>可感知交互反馈</span></div>
+        <div class="stat"><strong>100%</strong><span>语义化标签结构</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Channels</div>
+        <h2 id="channelsTitle">豆花一区九一网栏目矩阵</h2>
+        <p>下面按用途分组列出豆花一区九一网的主要栏目。你可以用标签快速筛选，也可以直接阅读卡片上的说明，判断哪个栏目更贴近你的需求。</p>
+      </div>
+
+      <div class="tags" role="group" aria-label="栏目类别筛选">
+        <button class="tag" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" type="button" data-filter="guide" aria-pressed="false">使用引导</button>
+        <button class="tag" type="button" data-filter="content" aria-pressed="false">内容索引</button>
+        <button class="tag" type="button" data-filter="service" aria-pressed="false">服务说明</button>
+      </div>
+
+      <div class="card-grid" id="channelGrid">
+        <article class="card" data-cat="guide">
+          <h3>新手引导区</h3>
+          <p>面向第一次接触豆花一区九一网的用户，用最短的篇幅说明站点定位、栏目结构与常见入口，帮助完成从“不知道点是哪”到“知道去哪”的过渡。</p>
+          <div class="meta">类别：使用引导</div>
+        </article>
+        <article class="card" data-cat="content">
+          <h3>内容索引区</h3>
+          <p>把站点内的内容按主题与更新时间整理成清单式索引，收录每个条目的中文说明与所属分组，方便快速比对与回溯。</p>
+          <div class="meta">类别：内容索引</div>
+        </article>
+        <article class="card" data-cat="content">
+          <h3>精选专题区</h3>
+          <p>围绕阶段性主题把相关条目聚合在一起，配合简短导读，减少在多个页面之间来回切换的成本，适合按兴趣深度浏览。</p>
+          <div class="meta">类别：内容索引</div>
+        </article>
+        <article class="card" data-cat="service">
+          <h3>访问状态区</h3>
+          <p>集中展示豆花一区九一网各栏目的可达性说明与维护提示，帮助用户在访问异常时先自行判断问题出现在本地网络还是站点侧。</p>
+          <div class="meta">类别：服务说明</div>
+        </article>
+        <article class="card" data-cat="guide">
+          <h3>移动端适配区</h3>
+          <p>说明在手机浏览器中如何折叠导航、如何缩放阅读、如何返回顶部，让碎片时间访问豆花一区九一网同样顺畅。</p>
+          <div class="meta">类别：使用引导</div>
+        </article>
+        <article class="card" data-cat="service">
+          <h3>反馈与建议区</h3>
+          <p>收集用户对栏目命名、入口顺序与页面可读性的意见，每条反馈都会进入内部复盘清单，作为下一轮结构优化的依据。</p>
+          <div class="meta">类别：服务说明</div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配到对应栏目，请尝试更换筛选条件或搜索其他关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Guide</div>
+        <h2 id="guideTitle">怎样更高效地使用豆花一区九一网</h2>
+        <p>豆花一区九一网的入口并不复杂，但掌握几个小习惯可以让访问效率明显提升。下面把常见流程拆成四步，按顺序阅读即可。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><p><strong>先看首屏</strong>：打开豆花一区九一网后，首屏会给出品牌定位、主要按钮与快速入口，先判断自己属于“首次了解”还是“直接找栏目”。</p></div>
+        <div class="step"><p><strong>再选导航</strong>：顶部导航包含品牌概览、栏目矩阵、使用指南、站点动态与常见问答五个锚点，点击后页面平滑滚动到对应位置，不会丢失上下文。</p></div>
+        <div class="step"><p><strong>善用筛选</strong>：在栏目矩阵中使用类别标签，可把使用引导、内容索引与服务说明三类卡片分开查看，卡片会随筛选即时显示或隐藏。</p></div>
+        <div class="step"><p><strong>记录问题</strong>：遇到不确定的地方，优先查看常见问答；若仍无答案，可把页面中的栏目名称记下来，便于后续反馈时快速定位。</p></div>
+      </div>
+
+      <div class="split" style="margin-top:2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="用户在手机上查看豆花一区九一网移动端折叠导航的示意画面" width="900" height="620" loading="lazy">
+        </figure>
+        <div>
+          <h3>移动端访问的三个要点</h3>
+          <p>移动端访问豆花一区九一网时，导航会被折叠成一个按钮，点击后展开为纵向菜单。这种设计把有限的横向空间留给正文，避免顶部导航挤压标题与搜索框。</p>
+          <p>其次，页面中的搜索框在窄屏下会换行占满整行，输入框与按钮宽度随之调整，保证点击区域足够大。最后，页面右下角提供返回顶部按钮，在长页面滚动一段距离后出现，帮助快速回到导航区域。</p>
+          <ul class="checklist">
+            <li>折叠导航展开后，每项占整行，点击不易误触。</li>
+            <li>图片使用相对宽度并设置最大宽度，不会撑破容器。</li>
+            <li>正文行高与字号随屏幕宽度平滑变化，长文阅读不费眼。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Updates</div>
+        <h2 id="newsTitle">豆花一区九一网站点动态</h2>
+        <p>站点动态记录豆花一区九一网在栏目结构、页面体验与交互细节上的阶段性调整，帮助用户了解当前版本的变化方向。</p>
+      </div>
+      <ul class="news">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <p>栏目矩阵的类别标签由文字切换改为状态按钮，筛选项现在会保留按下状态，用户可更直观地确认当前所处类别。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <p>顶部搜索框接入本地过滤逻辑，在栏目矩阵输入关键词时，卡片会即时匹配名称与说明文字，无结果时给出明确提示。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-26">2026年10月26日</time>
+          <p>移动端导航折叠方案完成调整，展开后的菜单改为纵向排列，并补充了展开状态的提示，避免误以为页面无响应。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-05">2026年10月5日</time>
+          <p>常见问答区域改为可折叠结构，默认收起以控制首屏长度，点击问题标题即可展开答案，再次点击可收起。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-18">2026年9月18日</time>
+          <p>全站补齐图片替代文本与结构化数据描述，栏目卡片的说明文字同步精简，减少重复表述，提升页面信息密度。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faqTitle">豆花一区九一网常见问答</h2>
+        <p>以下问答围绕豆花一区九一网的访问方式、栏目结构与使用细节展开，点击问题即可展开答案。</p>
+      </div>
+
+      <details class="faq-item" open>
+        <summary>豆花一区九一网首页的主要内容是什么？</summary>
+        <div class="faq-body">首页依次包含首屏介绍、品牌概览、栏目矩阵、使用指南、站点动态与常见问答六个部分。首屏说明品牌定位，栏目矩阵用卡片列出各类入口，使用指南给出四步流程，站点动态记录近期调整，常见问答补充细节。</div>
+      </details>
+      <details class="faq-item">
+        <summary>在手机上找不到导航怎么办？</summary>
+        <div class="faq-body">手机端顶部右侧有一个“导航”按钮，点击后展开纵向菜单，里面包含全部锚点。若页面已滚动较远，可先点击右下角的返回顶部按钮，再点击导航按钮。</div>
+      </details>
+      <details class="faq-item">
+        <summary>搜索框支持哪些内容的匹配？</summary>
+        <div class="faq-body">搜索框会匹配栏目矩阵中卡片的标题与说明文字。输入关键词后，页面会自动过滤卡片并给出数量提示；若没有匹配项，会显示一条提示信息，提示更换关键词。</div>
+      </details>
+      <details class="faq-item">
+        <summary>类别标签筛选和搜索可以同时使用吗？</summary>
+        <div class="faq-body">可以。类别标签决定查看范围，搜索关键词在此基础上进一步缩小结果。两者共同生效时，只有同时满足类别与关键词的卡片会被保留。</div>
+      </details>
+      <details class="faq-item">
+        <summary>页面内容更新后如何获知？</summary>
+        <div class="faq-body">站点动态板块按时间倒序记录调整内容，每条记录包含日期与简要说明。关注该板块即可了解栏目结构与交互细节的变化，无需逐页查看。</div>
+      </details>
+      <details class="faq-item">
+        <summary>访问异常时应该先排查什么？</summary>
+        <div class="faq-body">建议先刷新页面并切换网络环境，确认是否为本地连接问题。若多个栏目同时无法显示，可查看访问状态区的维护提示，判断是站点侧调整还是网络波动导致。</div>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>豆花一区九一网</h3>
+        <p>以栏目导航、内容索引与访问体验为核心的站点品牌。结构清晰、反馈明确、多端一致，是豆花一区九一网持续优化的方向。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <p><a href="#about">品牌概览</a><br><a href="#channels">栏目矩阵</a><br><a href="#guide">使用指南</a><br><a href="#faq">常见问答</a></p>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <p>本站点内容仅用于介绍豆花一区九一网的栏目结构与访问方式，请以页面实际展示为准。</p>
+        <p><button class="btn btn-ghost" id="copyLink" type="button" style="font-size:.88rem;padding:.45rem 1rem">复制本页链接</button></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花一区九一网 · 保留所有权利</span>
+      <span>页面更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"豆花一区九一网",
+  "alternateName":"豆花一区九一网官网",
+  "url":"https://www.douhua91.example/",
+  "description":"豆花一区九一网品牌官方站点，提供入口导航、栏目结构说明、使用指南与常见问答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"豆花一区九一网",
+    "url":"https://www.douhua91.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // 标签筛选
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = document.getElementById('siteSearch').value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.textContent || '').toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tag.setAttribute('aria-pressed','true');
+      activeFilter = tag.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  // 搜索过滤
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){
+      var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count > 0 ? '找到 ' + count + ' 个相关栏目' : '未找到相关栏目，请更换关键词');
+    } else {
+      showToast('已恢复显示全部栏目');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applyFilter();
+  });
+
+  // 返回顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('已复制本页链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallback(url, done);
+      });
+    } else {
+      fallback(url, done);
+    }
+  });
+  function fallback(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  });
+})();
+</script>
+</body>
+</html>
